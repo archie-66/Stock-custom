@@ -1,8 +1,8 @@
 {
  "date": "2026-11-30",
  "weekday": "一",
- "updatedAt": "2026-11-30 14:53",
- "complete": false,
+ "updatedAt": "2026-11-30 15:04",
+ "complete": true,
  "idx": {
   "open": 39904.07,
   "high": 41208.27,
@@ -22,7 +22,11 @@
  },
  "limitUp": 63,
  "limitDown": 0,
- "inst": null,
+ "inst": {
+  "foreign": 342.87,
+  "trust": 116.02,
+  "dealer": 69.93
+ },
  "instHistory": [
   {
    "date": "2026-11-13",
@@ -89,6 +93,12 @@
    "foreign": -296.28,
    "trust": 85.19,
    "dealer": -1.95
+  },
+  {
+   "date": "2026-11-30",
+   "foreign": 342.87,
+   "trust": 116.02,
+   "dealer": 69.93
   }
  ],
  "otcCount": 995,
